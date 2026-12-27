@@ -1,0 +1,13 @@
+import pandas as pd
+import numpy as np
+
+#Import dataset
+data = "D:\AIMAN\DSP\Dataset\Synthetic data\DSP_Aiman_Synthetic_Social_Media_Deduplicated.csv"
+df = pd.read_csv(data)
+
+#Display EDA
+print("Total Records:", df.shape[0])
+print("Total columns:", df.shape[1])
+
+print(df.columns.tolist())
+print(df.head())
